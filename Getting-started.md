@@ -36,14 +36,11 @@ the extra step for your phone. You can open this list again at any time under
 
 Tap **New server** and follow the steps:
 
-1. **Software.** If you are unsure, take **Paper**: it runs plugins and is the most widely used.
-   Take **Fabric**, **Forge** or **NeoForge** when you want mods, or **Modpack** to install a
-   whole pack from Modrinth.
+1. **Software.** Pick a **Quick start** preset (**Friends SMP**, **Cross-Play**, **Creative Build**, or **Modded Co-op**) or choose server software directly. If you are unsure, take **Leaf** (*Best for phones*) or **Paper**: both run plugins with strong performance. Take **Fabric**, **NeoForge**, or **Forge** for mods, **Modpack** to install a whole pack from Modrinth, or **Velocity** / **BungeeCord** / **Waterfall** for a proxy network.
 2. **Version.** The Minecraft version your friends play.
-3. **Basics.** A name and how much memory the server gets. The slider only goes as far as the
-   phone can spare right now.
-4. **Game.** Game mode, difficulty and the like. All of it can be changed later.
-5. **Features.** Public address, Bedrock players, other Minecraft versions, voice chat, world map and sleep when empty, each one switch.
+3. **Basics.** A name and how much memory the server gets. The slider only goes as far as the phone can spare right now.
+4. **Game.** Game mode, difficulty, optional **Admin username** (adds you to `ops.json` and `whitelist.json` right away), spawn protection (off by default for friend servers), and rules. All of it can be changed later.
+5. **Features.** Public address, Bedrock players, other Minecraft versions (ViaVersion / ViaFabric), voice chat, world map (BlueMap) and sleep when empty, each one switch.
 6. **Check and create.** Review every section (tap any block to edit it), read and accept the **Minecraft EULA** (`aka.ms/MinecraftEULA`), and create the server.
 
 The first start downloads the server and the Java it needs. After that, the round start button

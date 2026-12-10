@@ -22,13 +22,18 @@ seen and how long they played.
 - Hold a player to choose several, then whitelist, promote, kick or ban them in one step.
 - The megaphone sends a chat message, a title or an action-bar line to everyone.
 
-Most of this also works while the server is stopped: the app then writes to the server's files.
+Most of this also works while the server is stopped: the app then writes to the server's files. Live telemetry and actions are supported automatically on Paper-family servers (including Folia and Canvas) as well as **Fabric**, **NeoForge**, and **Forge** via bundled helper mods.
 
-## Content
+## Content & Config Editor
 
 Plugins, mods and datapacks. **Installed** shows what the server has, with updates when Modrinth
-has a newer build. **Search** finds new ones; the list only offers what fits the server's software
-and Minecraft version.
+has a newer build, and a **Config** shortcut that opens an expressive bottom sheet of that plugin's or mod's config files grouped by subfolder. **Search** finds new ones; the list only offers what fits the server's software and Minecraft version.
+
+Opening any `.yml`, `.yaml`, `.toml`, `.json`, `.properties`, `.cfg`, `.ini`, or **HOCON `.conf`** (BlueMap, Sponge, LuckPerms) file launches the **Visual / Raw** editor with live option search, pre-save syntax validation, and one-tap **Restore previous** backups.
+
+## Files
+
+Browse, upload, export, rename, and edit any file in the server directory. Use the search bar at the top of the current folder to search recursively by **File name**, **Content (key / value)**, or **Both** — tapping a content match opens the file directly in the Visual Editor filtered to your search term.
 
 ## Worlds
 
@@ -44,11 +49,13 @@ SD card or a cloud app's folder.
 
 The app makes a backup on its own before it changes a server's software or version.
 
-## Game
+## Game & Software Tuning
 
-Edit the server list message (MOTD) with a 2×8 Minecraft color grid and Bold / Italic / Reset
-buttons, or change difficulty, default game mode, player slots, view distance, PvP, flight and
-hardcore rules.
+- **Server list:** Pick a 64×64 `server-icon.png` from your gallery with live preview, and style the MOTD with a 2×8 Minecraft color grid and Bold / Italic / Reset buttons.
+- **Phone performance:** Switch between **Cool & battery**, **Balanced**, and **Maximum** profiles to tune view distance, simulation distance, and mob spawn/activation caps.
+- **Rules & World:** Adjust difficulty, game mode, player slots, PvP, flight, hardcore, live/offline **World rules** (`level.dat` gamerules), spawn protection, Nether/mob toggles, and Resource Pack URL (with automatic SHA-1 hashing).
+- **Software tuning:** Dedicated one-tap panels for **Leaf** (`config/leaf-global.yml`), **Purpur** (`purpur.yml`), **Paper-family** (`config/paper-world-defaults.yml`), and **Pumpkin** (`pumpkin.toml`).
+- **All server settings:** Categorized `server.properties` editor (`Gameplay`, `World`, `Access`, `Performance`, `Advanced`) with plain-language labels and per-key reset.
 
 ## Automation
 
@@ -59,7 +66,11 @@ hardcore rules.
 | Update automatically | Fetches the newest server build for the current Minecraft version before every start. |
 | Sleep when empty | Saves and stops the server when nobody is online. It stays in the server list; the first player who joins wakes it and joins again a moment later. |
 | Notify when a player joins | One notification per join. |
-| Scheduled tasks | Restart, save, backup, announcement or any command, every so many minutes or at a time of day. |
+| Scheduled tasks | Quick templates and a full-width editor for **Restart**, **Stop**, **Backup** (with configurable retention), **Save**, **Announcement**, or **multi-line Console commands** — scheduled by time & weekdays or custom minute intervals, with configurable player warning countdowns, skip-when-empty, tap-to-edit, and **Run now**. |
+
+## Server Network (Proxies)
+
+Connect Paper-family, **Fabric / Quilt** (via automatic **FabricProxy-Lite**), and **Pumpkin** backends behind **Velocity / Velocity-CTD**, or Paper / Spigot / Hybrid backends behind **BungeeCord / Waterfall** by dragging servers onto a proxy in **Server network**. Both Velocity (`velocity.toml`) and BungeeCord/Waterfall (`config.yml`) can be configured directly in the proxy's **Game** tab.
 
 ## Stats
 
